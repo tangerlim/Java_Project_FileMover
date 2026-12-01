@@ -21,7 +21,7 @@
     {
       "name": "고웹프",
       "match": {
-        "namePattern": "(\\d+)\\s*주차.*수업자료"
+        "namePattern": ".*react_(\\d+).*"
       },
       "target": "고웹프",
       "rename": "react_{1}.{ext}"
@@ -29,9 +29,10 @@
     {
       "name": "Java",
       "match": {
-        "glob": "*주차*강의자료*"
+        "namePattern": ".*Java\\s*(\\d+)\\s*주차.*"
       },
-      "target": "Java"
+      "target": "Java",
+      "rename": "Java {1}주차.{ext}"
     }
   ]
 }

@@ -182,18 +182,18 @@ java -Dstdout.encoding=UTF-8 -cp "out;lib/gson-2.11.0.jar" Java_Project.app.Main
 * 규칙은 위에서부터 검사하므로, `lab`이 들어간 파일은 다른 규칙 조건을 만족해도 WebServerProgram으로 감
 * 같은 장 번호·같은 확장자 파일이 또 오면 덮어쓰지 않고 `ch_8 (1).pdf`처럼 번호가 붙음
 
-| 항목 | 설명 |
-|---|---|
-| `watchDir` | 감시할 폴더 |
-| `baseDir` | `target`이 상대경로일 때 기준 폴더 (생략하면 `watchDir`) |
-| `rules` | 위에서부터 검사, 처음 맞는 규칙 하나만 적용 |
-| `match.extensions` | 확장자 목록 (점 없이, 대소문자 무시) |
-| `match.glob` | 파일명 와일드카드 (`*`, `?`, `[0-9]`) |
-| `match.namePattern` | 정규식 (대소문자 무시, 파일명 일부만 맞아도 됨). JSON이라 `\`는 `\\`로 |
-| `target` | 옮길 폴더 |
+| 항목 | 설명                                                                   |
+|---|----------------------------------------------------------------------|
+| `watchDir` | 감시할 폴더                                                               |
+| `baseDir` | `target`이 상대경로일 때 기준 폴더 (생략하면 `watchDir`)                            |
+| `rules` | 위에서부터 검사규칙 하나만 적용                                                    |
+| `match.extensions` | 확장자 목록 (점 없이, 대소문자 무시)                                               |
+| `match.glob` | 파일명 와일드카드 (`*`, `?`, `[0-9]`)                                        |
+| `match.namePattern` | 정규식 (대소문자 무시, 파일명 일부만 맞아도 됨). JSON이라 `\`는 `\\`로                      |
+| `target` | 옮길 폴더                                                                |
 | `rename` | 새 이름 (선택). `{name}` 원래 이름, `{ext}` 확장자, `{1}` 정규식 그룹, `{yyyy-MM}` 날짜 |
-| `stableSeconds` | (선택, 기본 2) 파일 크기가 이 시간 동안 안 변하면 다운로드 완료로 판단 |
-| `historyFile` | (선택) 처리 기록 파일 위치. 기본은 config.json 옆 `history.log` |
+| `stableSeconds` | (선택, 기본 2) 파일 크기가 이 시간 동안 안 변하면 다운로드 완료로 판단                          |
+| `historyFile` | (선택) 처리 기록 파일 위치. 기본은 config.json 옆 `history.log`                    |
 
 `match` 안의 조건은 적힌 것끼리 모두 만족해야 매칭 (AND)
 

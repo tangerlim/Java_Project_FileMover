@@ -18,8 +18,7 @@ import java.util.regex.PatternSyntaxException;
 // 파일 하나를 받아서 맞는 Rule을 찾아줌 (위에서부터 처음 맞는 것)
 public class RuleMatcher {
 
-    private final List<Rule> rules;
-    // 문자열 -> 컴파일된 객체. 파일마다 새로 만들지 않도록 미리 만들어 둠
+    private final List<Rule> rules; // 문자열 -> 컴파일된 객체. 파일마다 새로 만들지 않도록 미리 만들어 둠
     private final Map<String, PathMatcher> globCache = new HashMap<>();
     private final Map<String, Pattern> regexCache = new HashMap<>();
 
